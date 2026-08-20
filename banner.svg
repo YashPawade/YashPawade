@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 860 200" width="860" height="200">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#0a0e14" />
+      <stop offset="55%"  stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#0a0f0c" />
+    </linearGradient>
+    <radialGradient id="glowAccent" cx="88%" cy="50%" r="45%">
+      <stop offset="0%"   stop-color="#39d353" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="dotGrid" x="0" y="0" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.6" fill="#39d353" fill-opacity="0.10" />
+    </pattern>
+    <clipPath id="frame">
+      <rect width="860" height="200" rx="10" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="860" height="200" fill="url(#bgGrad)" />
+    <rect width="860" height="200" fill="url(#glowAccent)" />
+    <rect x="470" y="0" width="390" height="200" fill="url(#dotGrid)" />
+
+    <!-- Terminal chrome bar -->
+    <rect x="0" y="0" width="860" height="32" fill="#10151c" />
+    <line x1="0" y1="32" x2="860" y2="32" stroke="#1c2128" stroke-width="1" />
+    <circle cx="22" cy="16" r="5.5" fill="#ff5f56" />
+    <circle cx="42" cy="16" r="5.5" fill="#ffbd2e" />
+    <circle cx="62" cy="16" r="5.5" fill="#27c93f" />
+    <text x="430" y="20" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="12" fill="#6e7681">yash@dev — zsh — 860×200</text>
+
+    <!-- Prompt line -->
+    <text x="42" y="66" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="16" opacity="0">
+      <tspan fill="#39d353">➜</tspan><tspan fill="#58a6ff" dx="8">~</tspan><tspan fill="#e6edf3" dx="8">whoami</tspan>
+      <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="0.1s" fill="freeze" />
+    </text>
+
+    <!-- Name (as command output) -->
+    <text x="40" y="112" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="42" font-weight="700" fill="#e6edf3" letter-spacing="-1" opacity="0">
+      Yash Pawade
+      <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.55s" fill="freeze" />
+    </text>
+    <rect x="331" y="80" width="12" height="30" fill="#39d353" opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.5;0.52;1" dur="1.1s" begin="1.05s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Comment / subtitle -->
+    <text x="42" y="140" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="13.5" fill="#6e7681" opacity="0">
+      <tspan fill="#484f58">// </tspan>Full-stack developer · Android enthusiast · open-source builder
+      <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="1.0s" fill="freeze" />
+    </text>
+
+    <!-- Stats as a git-log style line -->
+    <g font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="13" opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="1.3s" fill="freeze" />
+      <text x="42" y="172"><tspan fill="#39d353">▸</tspan><tspan fill="#c9d1d9" dx="6">6 repos</tspan></text>
+      <text x="152" y="172"><tspan fill="#39d353">▸</tspan><tspan fill="#c9d1d9" dx="6">58 contributions</tspan></text>
+      <text x="312" y="172"><tspan fill="#39d353">▸</tspan><tspan fill="#c9d1d9" dx="6">6 projects</tspan></text>
+    </g>
+
+    <!-- Vertical divider -->
+    <line x1="473" y1="32" x2="473" y2="200" stroke="#1c2128" stroke-width="1" />
+
+    <!-- Avatar: hex frame -->
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="0.7s" fill="freeze" />
+      <polygon points="750,34 803,65 803,127 750,158 697,127 697,65"
+               fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+      <polygon points="750,26 811,61.5 811,132.5 750,168 689,132.5 689,61.5"
+               fill="none" stroke="#39d353" stroke-width="1.2" stroke-opacity="0.55" stroke-dasharray="4 5" />
+      <text x="750" y="108" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',ui-monospace,Consolas,monospace" font-size="38" font-weight="700" fill="#39d353">YP</text>
+    </g>
+
+    <rect width="860" height="200" fill="none" stroke="#21262d" stroke-width="1.5" />
+  </g>
+</svg>
